@@ -1,0 +1,12 @@
+{
+"name": "coolify-node-demo",
+"version": "1.0.0",
+"description": "Demo Node.js para Coolify",
+"main": "app.js",
+"scripts": {
+"start": "node app.js"
+},
+"engines": {
+"node": ">=14.0.0"
+}
+}
